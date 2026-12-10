@@ -82,6 +82,11 @@ public partial class CertAuthoritiesIndex {
         if (success) await ReloadAuthorities();
     }
 
+    private async Task ExportPublicKey(CaInfo cert) {
+        var export = Encoding.UTF8.GetBytes(cert.Certificate.ExportCertificatePem());
+        await _js.InvokeVoidAsync("downloadBytesAsFile", export, $"{cert.Metadata.Name}.crt");
+    }
+
     private async Task ViewFingerprints(Guid certId) {
         await _modal.CertificateDetails(certId, true);
     }

@@ -2604,4 +2604,7 @@ Inclusive start-end range (e.g. 192.168.2.10-192.168.2.20)</value>
   <data name="More" xml:space="preserve">
     <value>More</value>
   </data>
+  <data name="Export Public Key" xml:space="preserve">
+    <value>Export Public Key</value>
+  </data>
 </root>

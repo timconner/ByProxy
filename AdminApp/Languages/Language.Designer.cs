@@ -1852,6 +1852,15 @@ namespace ByProxy.AdminApp.Languages {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Export Public Key.
+        /// </summary>
+        public static string Export_Public_Key {
+            get {
+                return ResourceManager.GetString("Export Public Key", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Failed.
         /// </summary>
         public static string Failed {
